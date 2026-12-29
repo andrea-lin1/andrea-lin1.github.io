@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrea Lin, software engineer</title>
+<meta name="description" content="USC computer science graduate working on AI agent tooling, machine learning and graphics.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,750&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f7f5;--ink:#10281f;--soft:#4b6359;--line:#c5d5ce;--link:#12664f;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1f18;--ink:#e6f1ee;--soft:#9db6ad;--line:#294438;--link:#a9dcea;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif}
+main,header,footer{max-width:900px;margin:auto;padding:0 24px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15;margin:0}
+h1{font-size:clamp(3rem,11vw,6rem);font-weight:750;letter-spacing:-.03em}
+h2{font-size:2rem;margin:72px 0 8px}
+h3{font-size:1.3rem;font-weight:500}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+header{padding-top:64px}
+.intro{font-size:1.25rem;max-width:36em}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;font-weight:600}
+figure{margin:40px 0 0}
+video{width:100%;display:block;border-radius:16px;background:#0f2a20}
+figcaption,.tech{color:var(--soft);font-size:.92rem}
+figcaption{margin-top:8px}
+article,.row{border-top:1px solid var(--line);padding:24px 0;display:grid;grid-template-columns:1fr 1.6fr;gap:8px 32px}
+article p,.row p,.row ul{margin:0 0 8px}
+.row ul{padding-left:1.1em}
+footer{padding-top:64px;padding-bottom:48px;color:var(--soft)}
+@media(max-width:640px){article,.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<h1>Andrea Lin</h1>
+<p class="intro">I’m a software engineer with B.S. and M.S. degrees in computer science from USC (Dec 2026), looking for new grad roles. I like making complex systems visible and testable, from AI agents to thousands of water droplets.</p>
+<nav><a href="#projects">Projects</a><a href="resume.pdf">Resume</a><a href="https://github.com/andrea-lin1">GitHub</a><a href="https://linkedin.com/in/andrea-lin1">LinkedIn</a><a href="mailto:al.andrealin@gmail.com">Email me</a></nav>
+<figure>
+<video src="sprinklers.mp4" poster="sprinklers.jpg" controls muted loop playsinline aria-label="Six sprinklers spraying water in heart shapes"></video>
+<figcaption>Heart-shaped sprinklers from my team’s particle renderer, described below.</figcaption>
+</figure>
+</header>
+<main>
+<h2 id="projects">Projects</h2>
+
+<article><h3>AgentLint</h3><div>
+<p>Detects LLM agent tools whose code does more than their description says. A fine-tuned GraphCodeBERT cross-encoder reads both together and reaches 0.96 PR-AUC on held-out tools, and 0.85–0.94 on real GitHub tools with injected capabilities.</p>
+<p class="tech">Python, PyTorch, GraphCodeBERT. Team project.</p>
+<a href="https://github.com/andrea-lin1/AgentLint-Cross-Modal-Detection-of-Capability-Mismatches-in-LLM-Agent-Tools">View AgentLint code</a></div></article>
+
+<article><h3>Parallel ballistic particle renderer</h3><div>
+<p>An animated sprinkler scene, inspired by the K-drama <cite>Love in Disguise</cite>, that simulates water with particle physics. OpenMP parallelizes sprinkler emission and particle updates.</p>
+<p class="tech">C++17, OpenMP, CMake. Team project.</p>
+<a href="https://github.com/andrea-lin1/Parallel-Ballistic-Particle-Renderer">View particle renderer code</a></div></article>
+
+<article><h3>Particle snowfall and glTF scene renderer</h3><div>
+<p>A 3D recreation of a snowy scene from the K-drama <cite>Lovely Runner</cite>, with cats in place of the actors. It covers meshes, lighting, camera transforms, texture mapping and particle snowfall.</p>
+<p class="tech">C++, OpenGL, Blender. Team project.</p>
+<a href="https://github.com/andrea-lin1/Real-Time-Particle-Snowfall-and-glTF-Scene-Renderer">View snow scene code</a></div></article>
+
+<article><h3>Drama rating predictor</h3><div>
+<p>A neural network that predicts a drama’s rating from its details, trained on a dataset of 5,000 popular titles from MyDramaList, with a full preprocessing, training and evaluation pipeline.</p>
+<p class="tech">Python, PyTorch, scikit-learn, Pandas</p>
+<a href="https://github.com/andrea-lin1/predict-drama-rating">View rating predictor code</a></div></article>
+
+<article><h3>Let’s Get Lyrical</h3><div>
+<p>A full-stack lyrics analysis app using the Genius API. It draws word clouds across an artist’s songs, ranks favorites by drag and drop, and matches users with similar or opposite taste.</p>
+<p class="tech">React, Spring Boot, Java, MySQL, Jest, Cucumber. Team project.</p>
+<a href="https://github.com/andrea-lin1/LetsGetLyrical">View lyrics app code</a></div></article>
+
+<h2>Experience</h2>
+<div class="row"><div><h3>IBM</h3><p class="tech">Software developer intern, San Jose<br>May to Aug 2026</p></div><ul>
+<li>Traced a production AI agent framework end to end with OpenTelemetry.</li>
+<li>Made telemetry export run in parallel, removing a single point of failure.</li>
+<li>Built an automated evaluation pipeline scoring 5 production agents on 100+ scenarios each.</li></ul></div>
+<div class="row"><div><h3>Bionic Ear Lab</h3><p class="tech">Software developer volunteer, Los Angeles<br>Aug 2025 to May 2026</p></div><ul>
+<li>Built a full-stack hearing test app with Spring Boot and React.</li>
+<li>Designed the MySQL schema that tracks results over time.</li></ul></div>
+
+<h2>Skills</h2>
+<div class="row"><h3>Languages</h3><p>Python, Java, Go, Swift, C/C++, JavaScript, TypeScript, SQL, HTML/CSS</p></div>
+<div class="row"><h3>Frameworks and tools</h3><p>React, Spring Boot, PyTorch, Pandas, scikit-learn, MySQL, MongoDB, Docker, Kubernetes, AWS, OpenTelemetry, Langfuse, LangChain</p></div>
+</main>
+<footer>Hiring new grads? <a href="mailto:al.andrealin@gmail.com">al.andrealin@gmail.com</a></footer>
+</body>
+</html>
