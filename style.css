@@ -1,0 +1,34 @@
+:root{--bg:#fff;--ink:#37352f;--soft:#787774;--line:#e9e9e7;--hover:#f1f1ef;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#191919;--ink:#e3e2e0;--soft:#9b9a97;--line:#2f2f2f;--hover:#262626;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+main,header,footer{max-width:708px;margin:auto;padding:0 24px}
+h1,h2,h3{line-height:1.3;margin:0}
+h1{font-size:clamp(1.9rem,8vw,2.5rem);font-weight:700}
+.cursor{display:inline-block;width:3px;height:1em;margin:0 -5px 0 2px;vertical-align:-.12em;background:currentColor;animation:blink 1s step-end infinite}
+#rest{visibility:hidden}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.cursor{animation:none}}
+h2{font-size:1.5rem;margin:48px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:1.05rem;font-weight:600}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--soft)}
+a:hover{background:var(--hover)}
+a:focus-visible{outline:2px solid #2383e2;outline-offset:2px}
+header{padding-top:72px}
+.icon{font-size:4rem;line-height:1.2;margin-bottom:8px}
+nav{display:flex;flex-wrap:wrap;gap:4px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+nav a{color:var(--soft);text-decoration:none;padding:2px 8px;border-radius:4px}
+figure{margin:24px 0 0}
+video{width:100%;display:block;border-radius:4px}
+figcaption,.tech{color:var(--soft);font-size:.875rem}
+figcaption{margin-top:6px}
+article,.row{padding:14px 0}
+article p,.row p{margin:4px 0}
+.row ul{margin:4px 0;padding-left:1.4em}
+footer{padding-top:48px;padding-bottom:64px;color:var(--soft)}
+.stage{width:100%;height:300px;display:block;margin-top:24px;border-radius:6px;background:#10281f;touch-action:pan-y}
+.demo{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+article,.job{border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin:16px 0}
+pre{background:var(--hover);border-radius:4px;padding:12px;overflow-x:auto;font-size:.82rem}
+button{font:inherit;font-size:.9rem;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:4px 12px;margin-right:6px;cursor:pointer}
+button:hover{background:var(--hover)}
